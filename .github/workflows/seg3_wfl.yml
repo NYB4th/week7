@@ -12,5 +12,9 @@ jobs:                                                                     # comp
     runs-on: ubuntu-latest
     steps:
       - name: 1st
-        run:  echo "i did that"
-      - run: echo "another one" 
+        run:  echo "a number 2 large"
+      - name: 2nd check sw installation 
+        run: 
+          git --version
+          node --version
+          npm --version
