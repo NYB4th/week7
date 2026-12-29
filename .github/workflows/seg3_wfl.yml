@@ -7,10 +7,10 @@ jobs:                                                                     # comp
     steps:                                                                # steps is a list that contain maps 
       - name: first_step                                                  # name is optional can be -run
         run: echo "Welcome to the very first wf"                          # compulsory for steps  
-      - run2: echo "welcome 2nd step"                                     # without name 
+      - run: echo "welcome 2nd step"                                     # without name 
   jobs02:
     runs-on: ubuntu-latest
     steps:
       - name: 1st
         run:  echo "i did that"
-      - run2: echo "another one" 
+      - run: echo "another one" 
