@@ -7,4 +7,4 @@ jobs:                       # compulsory
     steps:                  # steps is a list that contain maps 
       - name: first_step    #name is optional can be -run
         run: echo "Welcome to the very first wf" #compulsory for steps  
-        -run2: echo "welcome 2nd step" # without name  
+        #-run2: echo "welcome 2nd step" # without name  
