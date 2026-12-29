@@ -1,10 +1,16 @@
-name: workflow_name         #name is compuslory for yaml file, name is custom
-on:                         #on is also compulsory for an yaml file
+name: workflow_name                                                       # name is compuslory for yaml file, name is custom
+on:                                                                       # on is also compulsory for an yaml file
   workflow_dispatch:        # compulsory
-jobs:                       # compulsory 
-  jobs01:                   # name of jobs are custom
-    runs-on: ubuntu-latest  # ubuntu in this case called the runner
-    steps:                  # steps is a list that contain maps 
-      - name: first_step    #name is optional can be -run
-        run: echo "Welcome to the very first wf" #compulsory for steps  
-        #-run2: echo "welcome 2nd step" # without name  
+jobs:                                                                     # compulsory 
+  jobs01:                                                                 # name of jobs are custom
+    runs-on: ubuntu-latest                                                # ubuntu in this case called the runner
+    steps:                                                                # steps is a list that contain maps 
+      - name: first_step                                                  # name is optional can be -run
+        run: echo "Welcome to the very first wf"                          # compulsory for steps  
+      - run2: echo "welcome 2nd step"                                     # without name 
+  jobs02:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 1st
+        run:  echo "i did that"
+      - run2: echo "another one" 
