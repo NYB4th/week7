@@ -14,7 +14,7 @@ jobs:                                                                     # comp
       - name: 1st
         run:  echo "a number 2 large"
       - name: 2nd check sw installation 
-        run: 
-          git --version
-          node --version
-          npm --version
+        run: |
+          git --version 
+          node --version 
+          npm --version 
