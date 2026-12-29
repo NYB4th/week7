@@ -11,10 +11,21 @@ jobs:                                                                     # comp
   jobs02:
     runs-on: ubuntu-latest
     steps:
-      - name: 1st
+      - name: 2nd job 1st step
         run:  echo "a number 2 large"
       - name: 2nd check sw installation 
-        run: |
+        run: |                                                          # | is compuslory to count new line as a different command
           git --version 
           node --version 
-          npm --version 
+          npm --version
+  jobs03:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 3rd job 1st step
+        run: |                                                          # syntax for dynamic data from github actions
+          echo "${{github.actor}}"                                     
+          echo "${{github.repository}}"
+          echo "${{github.sha}}"
+          echo "${{github.os}}"
+          echo "${{github.arch}}"
+        
