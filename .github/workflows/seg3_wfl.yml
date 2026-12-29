@@ -22,10 +22,10 @@ jobs:                                                                     # comp
     runs-on: ubuntu-latest
     steps:
       - name: 3rd job 1st step
-        run: |                                                          # syntax for dynamic data from github actions
+        run: |                                                          # syntax for dynamic data from github actions, runner is runs on data
           echo "${{github.actor}}"                                     
           echo "${{github.repository}}"
           echo "${{github.sha}}"
-          echo "${{github.os}}"
-          echo "${{github.arch}}"
+          echo "${{runner.os}}"
+          echo "${{runner.arch}}"
         
